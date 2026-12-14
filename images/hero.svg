@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" role="img" aria-labelledby="heroTitle">
+  <title id="heroTitle">An open book, a seated dog and a curled cat</title>
+  <rect width="640" height="560" rx="28" fill="#F8E7E0"/>
+  <circle cx="470" cy="150" r="92" fill="#F3D2C4"/>
+  <circle cx="150" cy="390" r="70" fill="#E7D3C4"/>
+  <path d="M120 250c40-8 90 6 150 8 70 2 120-20 190-8 40 7 70 28 90 48v150H120V250z" fill="#E7C3B2" opacity=".55"/>
+  <path d="M168 360c28-70 78-108 150-112 78-4 130 36 168 104 10 18 8 40-8 52-70 8-150 10-230 4-48-4-86-16-80-48z" fill="#FFF9F4" stroke="#2C2420" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M318 252c-4 40-2 80 2 118" fill="none" stroke="#2C2420" stroke-width="3" stroke-linecap="round"/>
+  <g fill="none" stroke="#C4A48A" stroke-width="3" stroke-linecap="round">
+    <path d="M210 300h70M206 322h78M214 344h60"/>
+    <path d="M360 292h78M356 314h86M364 336h70"/>
+  </g>
+  <path d="M430 248c8 28 6 58-2 78" fill="none" stroke="#8E4B3A" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="210" cy="430" rx="78" ry="36" fill="#C9845A"/>
+  <ellipse cx="168" cy="400" rx="28" ry="22" fill="#E0A57C"/>
+  <circle cx="248" cy="392" r="34" fill="#D89268"/>
+  <ellipse cx="270" cy="386" rx="16" ry="12" fill="#E8B898"/>
+  <circle cx="258" cy="386" r="3.2" fill="#2C2420"/>
+  <path d="M236 372c6-16 22-22 34-16" fill="none" stroke="#2C2420" stroke-width="3" stroke-linecap="round"/>
+  <path d="M150 430c-20 8-28 22-18 32 18 4 36-6 42-16" fill="#B8734E"/>
+  <ellipse cx="188" cy="456" rx="16" ry="8" fill="#F3EBE3"/>
+  <ellipse cx="230" cy="458" rx="16" ry="8" fill="#F3EBE3"/>
+  <path d="M470 390c28 8 48 28 46 52-36 10-78 8-112-4 8-28 34-52 66-48z" fill="#8E7468"/>
+  <circle cx="500" cy="378" r="26" fill="#A0897C"/>
+  <path d="M486 360l8-18 10 16M508 358l12-16 6 18" fill="#6E5A52"/>
+  <circle cx="508" cy="376" r="2.6" fill="#2C2420"/>
+  <path d="M430 430c18 6 28 16 24 26" fill="none" stroke="#6E5A52" stroke-width="6" stroke-linecap="round"/>
+</svg>
