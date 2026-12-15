@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#FAF3E3">
+  <meta name="theme-color" content="#F4EDE6">
   <meta name="format-detection" content="telephone=no">
   <title>A free gift: Still Yours — StoryByName</title>
   <meta name="description" content="Still Yours: short, gentle letters from the dog or cat you lost. A free download for readers of Until We Meet Again.">
@@ -15,21 +15,21 @@
   <meta property="og:title" content="A free gift: Still Yours — StoryByName">
   <meta property="og:description" content="Still Yours: short, gentle letters from the dog or cat you lost. A free download for readers of Until We Meet Again.">
   <meta property="og:url" content="https://storybyname.com/free/">
-  <meta property="og:image" content="https://storybyname.com/images/hero.jpg">
+  <meta property="og:image" content="https://storybyname.com/images/hero.svg">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../fonts/fraunces-variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/styles.css">
   <style>
+    .gift-section { padding-top: 1.5rem; padding-bottom: 2.5rem; }
     .gift-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.25rem, 4vw, 2.5rem); margin-top: 1.5rem; }
-    .gift-card { background: #fffaf0; border: 1px solid rgba(46, 36, 32, 0.18); border-radius: 18px; padding: clamp(1.1rem, 3vw, 1.75rem); text-align: center; box-shadow: 0 8px 24px rgba(138, 90, 18, 0.10); }
-    .gift-card img { width: min(220px, 62%); height: auto; border-radius: 6px; box-shadow: 0 10px 26px rgba(46, 36, 32, 0.28); margin: 0 auto 1.1rem; display: block; }
+    .gift-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: clamp(1.1rem, 3vw, 1.75rem); text-align: center; box-shadow: 0 8px 24px rgba(142, 75, 58, 0.10); }
+    .gift-card img { width: min(220px, 62%); height: auto; border-radius: 6px; box-shadow: 0 10px 26px rgba(44, 36, 32, 0.28); margin: 0 auto 1.1rem; display: block; }
     .gift-card h2 { margin: 0 0 0.35rem; font-size: 1.6rem; }
     .gift-card p { margin: 0 auto 1rem; max-width: 30ch; }
     .gift-actions { display: grid; gap: 0.75rem; justify-items: stretch; max-width: 18rem; margin: 0 auto; }
     .gift-note { margin-top: 2rem; max-width: 62ch; }
     @media (max-width: 40rem) { .gift-grid { grid-template-columns: 1fr; } }
   </style>
-  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -41,9 +41,9 @@
         <a href="../about.html">About</a>
         <a href="../faq.html">Questions</a>
         <a href="../contact.html">Contact</a>
-        <a class="nav-cta" href="mailto:support@storybyname.com?subject=Write%20to%20StoryByName">Write to us</a>
+        <a href="mailto:support@storybyname.com?subject=Write%20to%20StoryByName">Write to us</a>
       </nav>
-      <a class="header-write" href="mailto:support@storybyname.com?subject=Write%20to%20StoryByName">Write to us</a>
+      <a class="header-mail" href="mailto:support@storybyname.com?subject=Write%20to%20StoryByName">Write to us</a>
       <details class="nav-mobile">
         <summary>
           <span class="menu-closed">Menu</span>
@@ -61,14 +61,14 @@
   </header>
 
   <main id="content" tabindex="-1">
-    <div class="wrap page-intro">
+    <div class="wrap page-top stack">
       <h1>A free gift for you</h1>
       <p>Thank you for reading <em>Until We Meet Again</em>. Here is a small book to go with it.</p>
       <p><em>Still Yours</em> is a set of short letters, one to a page, written as if from the dog or the cat you lost. You can read one on a hard night and put it down again. There is no heaven in it and no signs. It is plain, kind and free.</p>
       <p>Choose the edition that fits.</p>
     </div>
 
-    <div class="wrap studies">
+    <div class="wrap gift-section">
       <div class="gift-grid">
         <section class="gift-card" id="dog" aria-labelledby="dog-h">
           <img src="cover-dog.jpg" width="600" height="960" alt="Cover of Still Yours, Letters From Your Dog, by Gordon Harkness" loading="lazy" decoding="async">
@@ -113,6 +113,5 @@
       <p class="copyright">© StoryByName</p>
     </div>
   </footer>
-  <script src="../js/main.js"></script>
 </body>
 </html>
